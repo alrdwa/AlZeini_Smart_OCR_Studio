@@ -1,27 +1,46 @@
-# Python compilation cache
+# Python
 __pycache__/
 *.py[cod]
-*$py.class
-.pytest_cache/
+*.pyo
 
-# Project Caches & Temporary folders
-.cache/
-geea_ocr_*/
+# Virtual environments
+venv/
+.venv/
+env/
 
-# Run Logs
+# Logs
 *.log
-ocr_studio.log
 
-# Reconstructed Outputs (Keep your local output directories private)
-*_Reconstructed/
-document_memory.db
+# Cache
+.cache/
+cache/
+*.db
+*.sqlite
+*.sqlite3
 
-# Build and Distribution folders
-build/
-dist/
-*.egg-info/
-.eggs/
+# Test & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
 
-# IDE files
+# IDE
 .vscode/
 .idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Local output
+output/
+outputs/
+temp/
+tmp/
+
+# Archives
+*.zip
