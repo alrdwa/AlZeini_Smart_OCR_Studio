@@ -1,0 +1,35 @@
+# AlZeini Smart OCR Studio - Configuration Settings (v1.2 Stable)
+
+ocr:
+  dpi: 300                      # Resolution for page images during OCR fallback (recommended: 300 for Arabic)
+  languages: "ara+eng"          # Target OCR languages ( ara = Arabic, eng = English )
+  fallback_to_tesseract: true   # Use PyMuPDF + Tesseract if OCRmyPDF is missing
+
+parallel:
+  enabled: true                 # Set true to enable multi-core page rendering and OCR
+  workers: "auto"               # "auto" (detects cores minus 1) or an integer (e.g., 2, 4)
+
+llm:
+  correct: true                 # Set true to enable LLM-based post-OCR correction
+  host: "localhost"             # Ollama server hostname
+  port: 11434                   # Ollama server port
+  model: null                   # Model name (null for auto-selection, or e.g., "gemma3:4b")
+  temperature: 0.1              # LLM temperature
+
+cache:
+  enabled: true                 # Enable caching of OCR and LLM results
+  dir: ".cache"                 # Directory for cached files
+
+memory:
+  enabled: true                 # Enable local SQLite Document Memory indexing
+  db_name: "document_memory.db" # Database filename inside output folder
+
+reconstruction:
+  formats: ["md", "html", "docx", "pdf"]
+  arabic_font_name: "Amiri"
+  arabic_font_path: "/usr/share/fonts/opentype/fonts-hosny-amiri/Amiri-Regular.ttf"
+  arabic_font_bold_path: "/usr/share/fonts/opentype/fonts-hosny-amiri/Amiri-Bold.ttf"
+
+logging:
+  level: "INFO"                 # Log levels: DEBUG, INFO, WARNING, ERROR
+  log_file: "ocr_studio.log"    # File path for logging output

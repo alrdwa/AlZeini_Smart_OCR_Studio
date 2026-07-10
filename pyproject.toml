@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alzeini-ocr-studio"
+version = "1.2.0"
+description = "AI-Powered local OCR & PDF Layout Reconstruction System for bilingual books."
+readme = "README.md"
+authors = [
+    { name = "AlZeini AI Content Factory", email = "info@alzeini-ai.com" }
+]
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Indexing"
+]
+requires-python = ">=3.9"
+dependencies = [
+    "pdfplumber>=0.10.0",
+    "PyMuPDF>=1.23.0",
+    "python-docx>=1.0.0",
+    "ollama>=0.1.0",
+    "reportlab>=4.0.0",
+    "pyyaml>=6.0",
+    "tqdm>=4.65.0",
+    "arabic-reshaper>=3.0.0",
+    "python-bidi>=0.4.2"
+]
+
+[project.urls]
+Homepage = "https://github.com/mohamed-al-zeini/AlZeini_Smart_OCR_Studio"
+Bug-Tracker = "https://github.com/mohamed-al-zeini/AlZeini_Smart_OCR_Studio/issues"
+
+[project.scripts]
+alzeini-ocr = "app:main"
