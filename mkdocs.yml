@@ -1,0 +1,66 @@
+site_name: AlZeini Smart OCR Studio
+site_description: AI-Powered local OCR & PDF Layout Reconstruction System
+site_author: AlZeini AI Content Factory
+repo_name: alrdwa/AlZeini_Smart_OCR_Studio
+repo_url: https://github.com/alrdwa/AlZeini_Smart_OCR_Studio
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+  - minify:
+      minify_html: true
+  - git-revision-date-localized:
+      type: datetime
+      timezone: UTC
+  - awesome-pages
+  - glightbox
+  - mermaid2:
+      arguments:
+        theme: 'neutral'
+
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - admonition
+  - attr_list
+  - md_in_html
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quick Start: quickstart.md
+  - User Guide: user_guide.md
+  - OCR Pipeline: ocr_pipeline.md
+  - AI Correction: ai_correction.md
+  - Plugins: plugins.md
+  - FAQ: faq.md
+  - Roadmap: roadmap.md

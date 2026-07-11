@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "AlZeini Smart OCR Studio"
+message: "If you use this software, please cite it."
+authors:
+  - family-names: "AlZeini"
+    given-names: "Mohamed"
+repository-code: "https://github.com/alrdwa/AlZeini_Smart_OCR_Studio"
+license: MIT
+version: 1.2.0
+date-released: 2026-07-10
